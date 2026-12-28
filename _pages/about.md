@@ -1,9 +1,9 @@
 ---
-permalink: /
+permalink: /about/
+redirect_to: https://masonq0813.github.io/
 title: "Hao Quan"
 author_profile: true
 redirect_from: 
-  - /about/
   - /about.html
 ---
 
